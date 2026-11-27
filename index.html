@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informationen zur betrieblichen OP-Verwaltung-Sicherung der Steinwerk Raumland Böhl GmbH.">
+  <title>OP-Verwaltung-Sicherung | Steinwerk Raumland Böhl GmbH</title>
+  <style>
+  :root { color-scheme: light; --ink:#172a3a; --muted:#526477; --line:#dce3e9; --accent:#d96a22; --bg:#f5f7f9; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  a { color:#105c8d; text-underline-offset:3px; }
+  a:hover { color:#0c3c5e; }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+  .wrap { width:min(100% - 2rem, 850px); margin-inline:auto; }
+  header { background:#fff; border-top:5px solid var(--accent); border-bottom:1px solid var(--line); }
+  .head { padding:20px 0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+  .brand { text-decoration:none; color:var(--ink); font-weight:750; font-size:1.05rem; letter-spacing:-.01em; }
+  .subbrand { color:var(--muted); display:block; font-size:.78rem; font-weight:500; letter-spacing:0; }
+  nav { display:flex; flex-wrap:wrap; gap:8px 20px; }
+  nav a { text-decoration:none; font-size:.9rem; font-weight:600; }
+  nav a[aria-current="page"] { color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:3px; text-underline-offset:7px; }
+  main { background:#fff; border:1px solid var(--line); border-radius:12px; margin-top:28px; margin-bottom:30px; padding:clamp(22px,5vw,45px); box-shadow:0 8px 30px rgba(18,41,63,.035); }
+  .eyebrow { color:#a34f15; font-size:.78rem; font-weight:750; text-transform:uppercase; letter-spacing:.085em; }
+  h1,h2,h3 { line-height:1.25; letter-spacing:-.018em; }
+  h1 { font-size:clamp(1.9rem,4.8vw,2.45rem); margin:.6rem 0 1.1rem; }
+  h2 { font-size:1.22rem; margin:2.1rem 0 .65rem; }
+  h3 { font-size:1.03rem; margin:1.3rem 0 .4rem; }
+  p { margin:.65rem 0 1rem; }
+  ul { padding-left:1.35rem; }
+  li { margin:.35rem 0; }
+  .lede { font-size:1.08rem; color:#334b5e; }
+  .note { background:#f3f7fa; border-left:4px solid var(--accent); padding:13px 18px; border-radius:0 7px 7px 0; }
+  .meta { font-size:.86rem; color:var(--muted); }
+  footer { color:var(--muted); font-size:.86rem; padding:0 0 26px; }
+  footer .wrap { display:flex; justify-content:space-between; gap:10px 25px; flex-wrap:wrap; }
+  footer a { color:var(--muted); }
+  address { font-style:normal; }
+  code { background:#f0f3f5; border-radius:3px; padding:0 .2em; overflow-wrap:anywhere; }
+  @media (max-width:520px) { .head { align-items:start; } nav { gap:6px 15px; } main { margin-top:16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="index.html">Steinwerk Raumland <span class="subbrand">Böhl GmbH · OP-Verwaltung-Sicherung</span></a>
+      <nav aria-label="Hauptnavigation"><a href="index.html" aria-current="page">Startseite</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="inhalt">
+    <p class="eyebrow">Interner Sicherungsdienst</p>
+    <h1>OP-Verwaltung-Sicherung</h1>
+    <p class="lede">Dieses Werkzeug dient der verschlüsselten Datensicherung der betrieblichen OP-Verwaltung (Verwaltung offener Posten) der Steinwerk Raumland Böhl GmbH.</p>
+    <p>Die Sicherung wird auf dem betrieblichen Server erstellt, vor der Übertragung verschlüsselt und über eine gesonderte Google-Drive-Verbindung gespeichert. Berechtigte Administratoren können Sicherungsstände bei Bedarf zur Wiederherstellung verwenden.</p>
+    <div class="note">
+      <strong>Nur für den internen Betrieb.</strong> Die Anwendung ist kein öffentlich zugänglicher Dienst und wird nicht für andere Unternehmen oder Privatpersonen angeboten. Über diese Website kann man sich weder anmelden noch Sicherungsdateien abrufen.
+    </div>
+    <h2>Google-Drive-Zugriff</h2>
+    <p>Die Anwendung verwendet für die Sicherungsdateien die Google-Drive-Berechtigung <code>drive.file</code>. Diese erlaubt den Zugriff auf Dateien, die von der Anwendung erstellt oder ihr ausdrücklich bereitgestellt wurden. Es wird kein Zugriff auf E-Mails, Kontakte oder Kalender angefordert.</p>
+    <h2>Informationen und Kontakt</h2>
+    <p>Wie die Website und die Google-Drive-Anbindung mit Daten umgehen, erläutert unsere <a href="datenschutz.html">Datenschutzerklärung</a>. Die Angaben zum Betreiber finden Sie im <a href="impressum.html">Impressum</a>.</p>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Steinwerk Raumland Böhl GmbH</span>
+      <span><a href="index.html">Startseite</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></span>
+    </div>
+  </footer>
+</body>
+</html>
